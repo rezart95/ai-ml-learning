@@ -14,4 +14,4 @@ This is study material. My production work is linked from [rezart95.github.io](h
 
 ## History
 
-This repository was `Machine_Learning_with_Python`. In December 2026 four other repositories were merged into it with their commit history kept: `Machine_Learning_with_R`, `R_Studio_Projects`, `mlops` and `ai`. Those repositories are archived and point here.
+This repository was `Machine_Learning_with_Python`. In December 2026 four other repositories were merged into it with their commit history kept: `Machine_Learning_with_R`, `R_Studio_Projects`, `mlops` and `ai`. Those repositories have since been removed; everything they held is here.
